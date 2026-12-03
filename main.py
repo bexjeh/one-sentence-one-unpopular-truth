@@ -5,6 +5,8 @@ Writes a single brutally honest sentence about an everyday phone habit
 to $MAKEFUN_OUTPUT_DIR/entry.txt (gate: 1-200 characters, one sentence).
 """
 
+# One line, one verdict: the phone feature blamed for the behaviour it enables.
+
 import os
 
 LINE = "Do Not Disturb isn't for resting; it's for ignoring people with a clear conscience."
